@@ -1,0 +1,15 @@
+# macOS
+__MACOSX/
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Git
+.git/
+
+# Long path issues - exclude problematic nested directories
+**/__MACOSX/**/*
+
